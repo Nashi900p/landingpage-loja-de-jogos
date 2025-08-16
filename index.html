@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LJ Games — Loja de Jogos</title>
+  <meta name="description" content="Loja de jogos digitais com curadoria gamer, entrega instantânea e suporte humano." />
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a class="brand" href="#">LJ<span>Games</span></a>
+      <nav class="menu" id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Catálogo</a>
+        <a href="#contato">Contato</a>
+        <a class="btn" href="#cta">Começar</a>
+      </nav>
+      <button class="burger" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Seu próximo mundo começa aqui</h1>
+      <p>Jogos selecionados, preço honesto e suporte sem enrolação. Você joga, nós resolvemos o resto.</p>
+      <div class="actions">
+        <a class="btn btn-ghost" href="#produtos">Ver catálogo</a>
+        <a class="btn" href="#contato">Falar com a loja</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="sobre">
+    <div class="container grid-3">
+      <div class="card">
+        <h3>Curadoria gamer</h3>
+        <p>Nada de lista inflada. Só títulos que valem seu tempo.</p>
+      </div>
+      <div class="card">
+        <h3>Entrega instantânea</h3>
+        <p>Key digital validada e nota em minutos.</p>
+      </div>
+      <div class="card">
+        <h3>Suporte humano</h3>
+        <p>Fale com gente de verdade. Sem ticket fantasma.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="produtos">
+    <div class="container">
+      <h2>Catálogo em destaque</h2>
+      <div class="grid-3">
+        <article class="product">
+          <img src="images/tw3.jpg" alt="The Witcher 3: Wild Hunt — Complete Edition">
+          <h4>The Witcher 3 — Complete</h4>
+          <p>RPG épico com dezenas de horas e DLCs lendárias.</p>
+          <div class="price">R$ 79,90</div>
+          <a class="btn" href="#">Comprar</a>
+        </article>
+
+        <article class="product">
+          <img src="images/cp2077.jpg" alt="Cyberpunk 2077 Ultimate">
+          <h4>Cyberpunk 2077 — Ultimate</h4>
+          <p>Night City como deveria ser. Inclui Phantom Liberty.</p>
+          <div class="price">R$ 129,90</div>
+          <a class="btn" href="#">Comprar</a>
+        </article>
+
+        <article class="product">
+          <img src="images/bloodborne.jpg" alt="Bloodborne">
+          <h4>Bloodborne (PC — emulação)</h4>
+          <p>Gótico, cruel, lindo. Recomendado para corajosos.</p>
+          <div class="price">R$ 89,90</div>
+          <a class="btn" href="#">Comprar</a>
+        </article>
+
+        <article class="product">
+          <img src="images/arkham.jpg" alt="Batman Arkham Knight">
+          <h4>Batman: Arkham Knight</h4>
+          <p>A cidade é sua. E o Batmóvel também.</p>
+          <div class="price">R$ 39,90</div>
+          <a class="btn" href="#">Comprar</a>
+        </article>
+
+        <article class="product">
+          <img src="images/alanwake2.jpg" alt="Alan Wake II">
+          <h4>Alan Wake II</h4>
+          <p>Terror psicológico de primeira. Traga a lanterna.</p>
+          <div class="price">R$ 199,90</div>
+          <a class="btn" href="#">Comprar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="cta">
+    <div class="container">
+      <h2>Quer recomendações sob medida?</h2>
+      <p>Conte seu orçamento e estilo favorito. Nós montamos sua lista perfeita.</p>
+      <a class="btn" href="#contato">Quero minha lista</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="container">
+      <h2>Contato</h2>
+      <form class="form" onsubmit="event.preventDefault(); alert('Mensagem enviada.');">
+        <label>Nome
+          <input type="text" required>
+        </label>
+        <label>E-mail
+          <input type="email" required>
+        </label>
+        <label>Mensagem
+          <textarea rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 LJ Games. Feito por Lucas.</p>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Catálogo</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
