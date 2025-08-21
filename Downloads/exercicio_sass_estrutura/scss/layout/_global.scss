@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-base;
+}
+
+body {
+  background-color: $color-bg;
+}
+
+li { list-style: none; }
+
+.container { @include container(); }
+
+section { padding: 56px 0; }
